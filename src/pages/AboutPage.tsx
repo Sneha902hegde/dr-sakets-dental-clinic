@@ -5,6 +5,7 @@ import Section from '../components/Section';
 import { Reveal, Stagger, StaggerItem } from '../components/Reveal';
 import AboutCTA from '../components/about/AboutCTA';
 import Contact from '../components/Contact';
+import SterilizationSection from '../components/about/SterilizationSection';
 
 const teamProfiles = [
   {
@@ -81,6 +82,8 @@ export default function AboutPage() {
           <p>That broader perspective allows us to discuss treatment in a connected way, whether you are exploring orthodontics, replacing missing teeth, considering oral surgery or seeking help with a complex dental concern.</p>
         </div>
       </Section>
+
+      <SterilizationSection />
 
       <Section eyebrow="Our philosophy" title="Thoughtful treatment begins with trust" className="bg-ink-50">
         <Stagger className="mt-12 grid gap-5 md:grid-cols-3">
