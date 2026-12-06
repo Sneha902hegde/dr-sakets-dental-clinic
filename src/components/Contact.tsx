@@ -1,8 +1,10 @@
 import { MapPin, Phone, MessageCircle, Clock, Navigation, CalendarPlus } from 'lucide-react';
 import { clinic, callLink, whatsappLink } from '../data/clinic';
+import { useNav } from '../hooks/useNav';
 import { Reveal } from './Reveal';
 
 export default function Contact() {
+  const { navigateToSection } = useNav();
   return (
     <section id="contact" className="py-20 sm:py-24">
       <div className="container-page">
@@ -91,10 +93,10 @@ export default function Contact() {
 
             <Reveal delay={0.25}>
               <div className="flex flex-col gap-3 sm:flex-row">
-                <a href="#contact" className="btn-primary flex-1">
+                <button onClick={() => navigateToSection('book')} className="btn-primary flex-1">
                   <CalendarPlus className="h-4 w-4" />
                   Book Appointment
-                </a>
+                </button>
                 <a
                   href={`https://www.google.com/maps/dir/?api=1&destination=${encodeURIComponent(clinic.address)}`}
                   target="_blank"

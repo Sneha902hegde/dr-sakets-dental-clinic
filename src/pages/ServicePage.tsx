@@ -61,7 +61,7 @@ function CardGrid({ items, className = '' }: { items: { title: string; text: str
 }
 
 function Hero({ service }: { service: ServiceContent }) {
-  const { navigate } = useNav();
+  const { navigate, navigateToSection } = useNav();
   return (
     <section className="relative overflow-hidden bg-gradient-to-br from-primary-50 via-white to-accent-50 pt-32 pb-20 sm:pt-40 sm:pb-28">
       <div className="pointer-events-none absolute inset-0 bg-grid opacity-40" />
@@ -72,7 +72,7 @@ function Hero({ service }: { service: ServiceContent }) {
           <h1 className="mt-5 max-w-3xl text-4xl font-extrabold leading-[1.08] tracking-tight text-ink-900 sm:text-5xl lg:text-6xl">{service.title}</h1>
           <p className="mt-6 max-w-2xl text-lg leading-relaxed text-ink-500 sm:text-xl">{service.subtitle}</p>
           <div className="mt-8 flex flex-col gap-3 sm:flex-row">
-            <button onClick={() => navigate('contact')} className="btn-primary"><ClipboardCheck className="h-4 w-4" /> Book an Appointment</button>
+            <button onClick={() => navigateToSection('book')} className="btn-primary"><ClipboardCheck className="h-4 w-4" /> Book an Appointment</button>
             <a href={whatsappLink(`Hello! I would like to know more about ${service.eyebrow}.`)} target="_blank" rel="noopener noreferrer" className="btn-whatsapp"><MessageCircle className="h-4 w-4" /> WhatsApp</a>
           </div>
           <p className="mt-6 text-sm font-medium text-primary-700">Serving families in Aundh and across Pune</p>
@@ -187,7 +187,7 @@ function Related({ service }: { service: ServiceContent }) {
 }
 
 function AppointmentCta({ service }: { service: ServiceContent }) {
-  const { navigate } = useNav();
+  const { navigate, navigateToSection } = useNav();
   return (
     <section className="relative overflow-hidden bg-gradient-to-br from-primary-800 via-primary-700 to-primary-900 py-20 sm:py-24">
       <div className="pointer-events-none absolute inset-0 bg-grid opacity-20" />
@@ -196,7 +196,7 @@ function AppointmentCta({ service }: { service: ServiceContent }) {
           <span className="inline-flex items-center gap-2 rounded-full bg-white/10 px-4 py-1.5 text-xs font-semibold uppercase tracking-[0.18em] text-accent-200 ring-1 ring-white/15">Begin your smile journey</span>
           <h2 className="mt-4 text-3xl font-bold leading-tight text-white sm:text-4xl">Let’s talk about your {service.eyebrow.toLowerCase()} needs</h2>
           <p className="mt-4 text-base leading-relaxed text-primary-100 sm:text-lg">Book a consultation at Dr. Saket’s clinic in Aundh, Pune. Treatment suitability is determined after a clinical evaluation.</p>
-          <div className="mt-8 flex flex-col justify-center gap-3 sm:flex-row"><button onClick={() => navigate('contact')} className="btn bg-accent-400 text-white hover:bg-accent-500"><ClipboardCheck className="h-4 w-4" /> Book Appointment</button><a href={clinic.phoneHref} className="btn bg-white/10 text-white ring-1 ring-white/20 hover:bg-white/20"><HeartPulse className="h-4 w-4" /> Call the Clinic</a></div>
+          <div className="mt-8 flex flex-col justify-center gap-3 sm:flex-row"><button onClick={() => navigateToSection('book')} className="btn bg-accent-400 text-white hover:bg-accent-500"><ClipboardCheck className="h-4 w-4" /> Book Appointment</button><a href={clinic.phoneHref} className="btn bg-white/10 text-white ring-1 ring-white/20 hover:bg-white/20"><HeartPulse className="h-4 w-4" /> Call the Clinic</a></div>
         </Reveal>
       </div>
     </section>

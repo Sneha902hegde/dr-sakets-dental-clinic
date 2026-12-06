@@ -1,8 +1,8 @@
 import { motion } from 'framer-motion';
 import { CalendarPlus, Phone, MessageCircle } from 'lucide-react';
 import { callLink, whatsappLink } from '../data/clinic';
+import { useSectionNav } from '../hooks/useSectionNav';
 import { Reveal } from './Reveal';
-import { useScrollTo } from '../hooks/useScrollTo';
 
 type Props = {
   eyebrow: string;
@@ -12,7 +12,7 @@ type Props = {
 
 /** Final CTA band reused across treatment + contact pages. */
 export default function FinalCTA({ eyebrow, title, subtitle }: Props) {
-  const toSection = useScrollTo();
+  const toSection = useSectionNav();
   return (
     <section className="relative overflow-hidden bg-gradient-to-br from-primary-800 via-primary-700 to-primary-900 py-20 sm:py-24">
       <div className="pointer-events-none absolute inset-0 bg-dots opacity-[0.06]" />
@@ -36,7 +36,7 @@ export default function FinalCTA({ eyebrow, title, subtitle }: Props) {
             viewport={{ once: true }}
             transition={{ duration: 0.7, delay: 0.2, ease: [0.22, 1, 0.36, 1] }}
           >
-            <button onClick={() => toSection('#book')} className="btn bg-accent-400 text-white shadow-soft hover:bg-accent-500 hover:-translate-y-0.5">
+            <button onClick={() => toSection('book')} className="btn bg-accent-400 text-white shadow-soft hover:bg-accent-500 hover:-translate-y-0.5">
               <CalendarPlus className="h-4 w-4" />
               Book Appointment
             </button>

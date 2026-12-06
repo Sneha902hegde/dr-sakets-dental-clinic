@@ -32,7 +32,7 @@ export default function BracesCTA() {
             viewport={{ once: true }}
             transition={{ duration: 0.7, delay: 0.2, ease: [0.22, 1, 0.36, 1] }}
           >
-            <button onClick={() => toSection('#contact')} className="btn bg-accent-400 text-white shadow-soft hover:bg-accent-500 hover:-translate-y-0.5">
+            <button onClick={() => toSection('book')} className="btn bg-accent-400 text-white shadow-soft hover:bg-accent-500 hover:-translate-y-0.5">
               <CalendarPlus className="h-4 w-4" />
               Book Appointment
             </button>

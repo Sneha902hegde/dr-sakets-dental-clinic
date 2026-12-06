@@ -162,7 +162,7 @@ export default function Navbar() {
 
         {/* Desktop CTA */}
         <div className="hidden lg:block">
-          <button onClick={() => navigate('contact')} className="btn-primary !px-5 !py-2.5">
+          <button onClick={() => navigateToSection('book')} className="btn-primary !px-5 !py-2.5">
             <CalendarPlus className="h-4 w-4" />
             Book Appointment
           </button>
@@ -237,7 +237,7 @@ export default function Navbar() {
                 )}
               </ul>
               <div className="mt-3 border-t border-ink-100 pt-4">
-                <button onClick={() => { setOpen(false); navigate('contact'); }} className="btn-primary w-full">
+                <button onClick={() => { setOpen(false); navigateToSection('book'); }} className="btn-primary w-full">
                   <CalendarPlus className="h-4 w-4" />
                   Book Appointment
                 </button>

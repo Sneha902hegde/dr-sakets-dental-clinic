@@ -1,11 +1,11 @@
 import { motion } from 'framer-motion';
 import { CalendarPlus, MessageCircle, Phone, MapPin, GraduationCap } from 'lucide-react';
 import { callLink, whatsappLink } from '../../data/clinic';
-import { useScrollTo } from '../../hooks/useScrollTo';
+import { useSectionNav } from '../../hooks/useSectionNav';
 import { bracesHero } from '../../data/treatments';
 
 export default function BracesHero() {
-  const toSection = useScrollTo();
+  const toSection = useSectionNav();
   return (
     <section
       className="relative flex min-h-screen items-center overflow-hidden bg-gradient-to-b from-primary-50 via-white to-ink-50 pt-24 pb-16"
@@ -56,7 +56,7 @@ export default function BracesHero() {
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.7, delay: 0.3, ease: [0.22, 1, 0.36, 1] }}
           >
-            <button onClick={() => toSection('#book')} className="btn-primary">
+            <button onClick={() => toSection('book')} className="btn-primary">
               <CalendarPlus className="h-4 w-4" />
               Book Appointment
             </button>

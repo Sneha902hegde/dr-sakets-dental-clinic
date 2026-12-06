@@ -1,8 +1,7 @@
 import { motion } from 'framer-motion';
 import { CalendarPlus, MessageCircle, Images } from 'lucide-react';
 import { whatsappLink } from '../../data/clinic';
-import { useSectionNav } from '../../hooks/useSectionNav';
-import { galleryHero } from '../../data/gallery';
+import { useSectionNav } from '../../hooks/useSectionNav';import { galleryHero } from '../../data/gallery';
 
 export default function GalleryHero() {
   const toSection = useSectionNav();
@@ -54,7 +53,7 @@ export default function GalleryHero() {
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.7, delay: 0.3, ease: [0.22, 1, 0.36, 1] }}
         >
-          <button onClick={() => toSection('#book')} className="btn-primary">
+          <button onClick={() => toSection('book')} className="btn-primary">
             <CalendarPlus className="h-4 w-4" />
             Book Appointment
           </button>

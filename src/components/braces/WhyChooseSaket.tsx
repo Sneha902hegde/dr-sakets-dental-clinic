@@ -1,14 +1,15 @@
 import {
   GraduationCap, Sparkles, Award, Globe, Microscope, UserRound, HeartHandshake, Cpu, Stethoscope,
 } from 'lucide-react';
+import { GraduationCap, Sparkles, Award, Globe, Microscope, UserRound, HeartHandshake, Cpu, Stethoscope } from 'lucide-react';
 import { Reveal, Stagger, StaggerItem } from '../Reveal';
-import { useScrollTo } from '../../hooks/useScrollTo';
+import { useSectionNav } from '../../hooks/useSectionNav';
 import { whyChooseSaket } from '../../data/treatments';
 
 const icons = [GraduationCap, Sparkles, Award, Globe, Microscope, UserRound, HeartHandshake, Cpu];
 
 export default function WhyChooseSaket() {
-  const toSection = useScrollTo();
+  const toSection = useSectionNav();
   return (
     <section id="why" className="relative overflow-hidden bg-gradient-to-b from-ink-50 to-white py-20 sm:py-24">
       <div className="pointer-events-none absolute -right-20 top-10 h-72 w-72 rounded-full bg-primary-200/30 blur-3xl" />
@@ -63,7 +64,7 @@ export default function WhyChooseSaket() {
 
             <Reveal delay={0.2}>
               <div className="mt-8">
-                <button onClick={() => toSection('#book')} className="btn-primary">
+                <button onClick={() => toSection('book')} className="btn-primary">
                   Book a Consultation
                 </button>
               </div>

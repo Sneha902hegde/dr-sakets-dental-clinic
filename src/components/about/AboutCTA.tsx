@@ -37,7 +37,7 @@ export default function AboutCTA() {
                   <Phone className="h-4 w-4" />
                   Call Now
                 </a>
-                <button onClick={() => toSection('#contact')} className="btn bg-accent-400 text-white shadow-soft hover:bg-accent-500 hover:-translate-y-0.5">
+                <button onClick={() => toSection('book')} className="btn bg-accent-400 text-white shadow-soft hover:bg-accent-500 hover:-translate-y-0.5">
                   <CalendarPlus className="h-4 w-4" />
                   Book Appointment
                 </button>

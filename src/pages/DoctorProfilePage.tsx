@@ -19,7 +19,7 @@ import Contact from '../components/Contact';
 type DoctorProfilePageProps = { doctorKey: DoctorProfileKey };
 
 export default function DoctorProfilePage({ doctorKey }: DoctorProfilePageProps) {
-  const { navigate } = useNav();
+  const { navigate, navigateToSection } = useNav();
   const profile = doctorProfiles[doctorKey];
   const isSaket = doctorKey === 'saket';
   const isSneha = doctorKey === 'sneha';
@@ -59,7 +59,7 @@ export default function DoctorProfilePage({ doctorKey }: DoctorProfilePageProps)
                 ))}
               </div>
             )}
-            <button onClick={() => navigate('contact')} className="btn-primary mt-8"><CalendarPlus className="h-4 w-4" /> Book an Appointment</button>
+            <button onClick={() => navigateToSection('book')} className="btn-primary mt-8"><CalendarPlus className="h-4 w-4" /> Book an Appointment</button>
           </Reveal>
         </div>
       </section>
@@ -124,7 +124,7 @@ export default function DoctorProfilePage({ doctorKey }: DoctorProfilePageProps)
             <h2 className="mt-4 text-3xl font-bold leading-tight text-white sm:text-4xl">Let’s discuss your dental care</h2>
             <p className="mt-4 text-base leading-relaxed text-primary-100 sm:text-lg">Meet our team at {clinic.shortName} and receive clear guidance after a clinical evaluation.</p>
             <div className="mt-8 flex flex-col justify-center gap-3 sm:flex-row">
-              <button onClick={() => navigate('contact')} className="btn bg-accent-400 text-white hover:bg-accent-500"><CalendarPlus className="h-4 w-4" /> Book Appointment</button>
+              <button onClick={() => navigateToSection('book')} className="btn bg-accent-400 text-white hover:bg-accent-500"><CalendarPlus className="h-4 w-4" /> Book Appointment</button>
               <a href={callLink} className="btn bg-white/10 text-white ring-1 ring-white/20 hover:bg-white/20"><Phone className="h-4 w-4" /> Call the Clinic</a>
             </div>
           </Reveal>
