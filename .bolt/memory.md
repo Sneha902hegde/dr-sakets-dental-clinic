@@ -9,24 +9,29 @@
 
 - Warm, professional, trust-oriented (smile/dental framing).
 - Production-quality, polished presentation expected by default per `.bolt/prompt`.
+- Consultant profiles written in full, formal third-person bios covering education, clinical interests, and care philosophy.
 
 ## Visual design & UX direction
 
 - Tech stack: Vite + React, JSX, Tailwind CSS, Lucide React icons (no extra UI/icon packages unless requested).
-- About page includes "People Behind Every Smile" doctor profile cards (real photos where available; placeholders otherwise).
-- Sterilization section added to the About/Clinic story area: responsive layout, equipment highlights with readable details, subtle interactions, supplied photo included.
-- Prefer real images over placeholders when assets already exist in the project.
+- Doctor profile cards pattern: photo (real when available), name, title, full bio text.
+- Prefer real images over placeholders when assets already exist in the project; photos supplied per doctor must be matched correctly to the right person.
+- Responsive layout, subtle interactions, profiles may link to relevant care sections.
 
 ## Decisions, constraints & rationale
 
-- Sterilization section presents hospital-grade, best-in-class protocol; highlights Class B autoclave, top-class ultrasonic cleanser, water distiller for safe/clean water.
-- Section placed after clinic overview; targeted addition preserving rest of page.
-- Dr. Saket and Dr. Sneha placeholders replaced with existing real portraits; Dr. Aheli card left unchanged.
+- Sterilization section: hospital-grade protocol; highlights Class B autoclave, ultrasonic cleanser, water distiller; placed after clinic overview.
+- Dr. Saket and Dr. Sneha placeholders replaced with existing real portraits; Dr. Aheli card unchanged.
+- Our Consultants page expanded with two new consultant profiles using user-supplied photos and bios:
+  - Dr. Deep Shah, Consultant Endodontist (BDS KLE Dental College, Belgaum; MDS Coorg Dental College — Conservative Dentistry & Endodontics; root canal, TMJ, occlusal therapy, laser-assisted treatments, full-mouth rehab).
+  - Dr. Maitreyee Bhosle Shah, Paediatric Dentist & Laser Specialist (BDS KLE Belagavi; MDS Paediatric Dentistry, RGUHS Bengaluru; paediatric laser applications, tongue-tie assessment, PBM/PDT).
+- Dr. Aheli Pal's consultant profile retained alongside the two new ones.
 - Avoid installing additional packages for UI/themes/icons unless absolutely necessary.
 
 ## Open questions & assumptions
 
-- Exact image asset paths inferred from project files; confirm if new doctors or new images are added.
+- Exact image asset paths inferred from project files; confirm mapping when new doctors/photos are added.
 - Dr. Aheli may also need a real photo update later.
 - Broader site structure (routes, pages) not yet fully mapped — update as work progresses.
-- Sterilization section copy/equipment list based on user request; verify accuracy if clinical details change.
+- Sterilization copy/equipment list based on user request; verify accuracy if clinical details change.
+- Consultant roster may keep growing; card pattern should stay reusable.
