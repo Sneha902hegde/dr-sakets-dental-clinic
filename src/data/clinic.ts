@@ -61,17 +61,17 @@ export const navLinks: NavLink[] = [
         label: 'Our Team',
         to: '/our-team/dr-saket',
         children: [
-          { label: 'Dr. Saket Rallabhandi', to: '/our-team/dr-saket' },
-          { label: 'Dr. Sneha Hegde', to: '/our-team/dr-sneha' },
+          { label: 'Dr. Saket Rallabhandi (Orthodontist)', to: '/our-team/dr-saket' },
+          { label: 'Dr. Sneha Hegde (Prosthodontist)', to: '/our-team/dr-sneha' },
         ],
       },
       {
         label: 'Our Consultants',
         to: '/our-consultants',
         children: [
-          { label: 'Dr. Aheli Pal', to: '/our-consultants/dr-aheli' },
-          { label: 'Dr. Deep Shah', to: '/our-consultants/dr-deep-shah' },
-          { label: 'Dr. Maitreyee Bhosle Shah', to: '/our-consultants/dr-maitreyee-bhosle-shah' },
+          { label: 'Dr. Aheli Pal (Oral & Maxillofacial Surgeon)', to: '/our-consultants/dr-aheli' },
+          { label: 'Dr. Deep Shah (Endodontist)', to: '/our-consultants/dr-deep-shah' },
+          { label: 'Dr. Maitreyee Bhosle Shah (Paediatric Dentist)', to: '/our-consultants/dr-maitreyee-bhosle-shah' },
         ],
       },
     ],
