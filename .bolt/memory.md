@@ -13,20 +13,23 @@
 ## Visual design & UX direction
 
 - Tech stack: Vite + React, JSX, Tailwind CSS, Lucide React icons (no extra UI/icon packages unless requested).
-- Consultant profile page pattern: photo, name with credentials, role/title line, full bio, bulleted areas of expertise, philosophy section, CTAs to book appointment and explore related treatments.
+- Consultant profile page pattern: photo, name with credentials, role/title line, full bio, bulleted expertise, philosophy section, CTAs to book appointment and related treatments.
 - Prefer real images over placeholders when assets exist; match supplied photos to correct person.
 - Responsive layout, subtle interactions; production-quality per `.bolt/prompt`.
+- Emergency banner component (red emergency icon, call + WhatsApp buttons) exists on contact page; now also rendered on home page, directly under hero and above the "dental care that puts you first" section.
 
 ## Decisions, constraints & rationale
 
-- Navigation restructured: no standalone consultants landing page. "Our Consultants" is a heading inside the header (nested under About Us hover) with a dropdown linking to each consultant's own profile page.
+- Navigation: no standalone consultants landing page. "Our Consultants" is a heading inside the header (nested under About Us hover) with a dropdown linking to each consultant's profile page.
 - Routes/SEO/sitemap updated for per-consultant pages; old combined page removed; About page button link updated; build verified.
 - Dr. Aheli Pal profile fully expanded from user-supplied content: MDS (Oral & Maxillofacial Surgery, Sharad Pawar Dental College, DMIMS), BDS (Manipal), Laser Dentistry Fellowship (University of Genoa, Italy), ATLS provider, DHA (Dubai) eligibility; expertise spans impaction surgery, implants (bone grafting, sinus lifts, full-mouth rehab), surgical orthodontics/TADs, oral pathology, laser-assisted surgery, TMJ/facial pain; academic highlights: 9+ publications, design patent (Single Piece Hybrid Dental Implant), copyright (TMJ Assessment Proforma).
 - Consultant roster: Dr. Saket, Dr. Aheli Pal, Dr. Deep Shah (Endodontist), Dr. Maitreyee Bhosle Shah (Paediatric Dentist & Laser Specialist); Dr. Saket and Dr. Sneha placeholders replaced with real portraits.
 - Sterilization section highlights Class B autoclave, ultrasonic cleanser, water distiller.
-- Consultant data lives in a shared data source so cards and profile pages stay in sync; dropdown/profile pattern should remain reusable as roster grows.
-- **Appointment CTA convention (site-wide):** every "Book Appointment" button (header, home hero, service pages, braces/gallery pages, About page, doctor/consultant profiles, footer contact card, closing CTA bands) must route to the contact page and scroll directly to the appointment form (section id `book`) via `navigateToSection('book')` — never to the top of the contact page or a local section. Apply this pattern to any new Book Appointment CTAs.
-- A shared helper (`navigateToSection`) handles cross-page navigation plus scroll-to-form; reuse it rather than ad-hoc links.
+- Consultant data lives in a shared data source so cards and profile pages stay in sync; dropdown/profile pattern reusable as roster grows.
+- **Appointment CTA convention (site-wide):** every "Book Appointment" button must route to the contact page and scroll to the appointment form (section id `book`) via `navigateToSection('book')` — never to the top of contact page or a local section. Apply to any new Book Appointment CTAs.
+- Shared helper (`navigateToSection`) handles cross-page navigation plus scroll-to-form; reuse it rather than ad-hoc links.
+- **Emergency banner:** user wants "in pain or swelling, don't wait, call us" banner present on home page too — placement fixed at under hero, above the trust/"dental care that puts you first" section; mirror this placement/pattern if the banner is added to more pages.
+- Fixed a duplicate import in the braces page's "Why choose Dr. Saket" section that was breaking the build; site builds cleanly.
 
 ## Open questions & assumptions
 
