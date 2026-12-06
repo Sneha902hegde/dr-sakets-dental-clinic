@@ -9,6 +9,7 @@ type ConsultantProfile = {
   name: string;
   role: string;
   text: string;
+  bio: string[];
   image?: string;
   icon: typeof UserRound;
   page: Page;
@@ -19,21 +20,33 @@ const consultants: ConsultantProfile[] = [
     name: 'Dr. Aheli Pal',
     role: 'Oral & Maxillofacial Surgeon',
     text: 'Surgical consultation for impacted teeth, oral surgical conditions, facial trauma and jaw-related concerns.',
+    bio: ['Dr. Aheli Pal is a Board-Certified Oral and Maxillofacial Surgeon with an MDS in Oral & Maxillofacial Surgery from Datta Meghe Institute of Medical Sciences, Wardha.'],
     image: '/images/about/oral_surgeon_in_aundh,_nagras_road.jpeg',
     icon: UserRound,
     page: 'our-team-dr-aheli',
   },
   {
-    name: 'Consultant Pedodontist',
-    role: 'Children’s Dentistry',
-    text: 'Gentle, age-appropriate care supporting healthy growth, positive dental visits and confident habits for children.',
+    name: 'Dr. Maitreyee Bhosle Shah',
+    role: 'Consultant Paediatric Dentist & Laser Specialist',
+    text: 'Gentle, preventive and growth-focused dental care for infants, children and adolescents.',
+    bio: [
+      'Dr. Maitreyee Bhosle Shah is a Paediatric Dentist and Laser Specialist dedicated to gentle, preventive and growth-focused dental care for infants, children and adolescents. She completed her BDS from KLE Dental College, Belagavi, and her MDS in Paediatric Dentistry from Rajiv Gandhi University of Health Sciences, Bengaluru.',
+      'Her clinical approach emphasises early intervention, preventive dentistry and the evaluation of oral habits and breathing patterns to support healthy oral and craniofacial development. With expertise in paediatric dental laser applications, she provides minimally invasive care, including assessment and treatment of infant tongue-tie when clinically indicated. She also incorporates photobiomodulation (PBM) and photodynamic therapy (PDT) into selected treatment protocols to support tissue healing and patient comfort.',
+    ],
+    image: '/images/Pedodontist_Aundh.jpg',
     icon: Baby,
     page: 'pediatric-dentistry',
   },
   {
-    name: 'Consultant Endodontist',
-    role: 'Root Canal & Tooth Preservation',
-    text: 'Specialist support for diagnosing and treating concerns affecting the inside of the tooth, with a focus on preserving natural teeth where possible.',
+    name: 'Dr. Deep Shah',
+    role: 'Consultant Endodontist',
+    text: 'Precision-focused care for dental pulp conditions, infections, root canal treatment and natural tooth preservation.',
+    bio: [
+      'Dr. Deep Shah is a Consultant Endodontist dedicated to the diagnosis and treatment of conditions affecting the dental pulp and surrounding tissues. He completed his BDS from KLE Dental College, Belgaum, followed by his MDS from Coorg Dental College, specialising in Conservative Dentistry and Endodontics.',
+      'His clinical interests include root canal treatment, management of dental infections, TMJ management, occlusal therapy, laser-assisted treatments and full-mouth rehabilitation. With an emphasis on careful diagnosis, precision and patient comfort, he aims to preserve natural teeth while addressing the functional and restorative needs of each patient.',
+      'Committed to continuous learning and the advancement of his clinical skills, Dr. Deep believes in personalised treatment planning that helps restore oral comfort, function and confidence in every smile.',
+    ],
+    image: '/images/Endodontist_Aundh.jpeg',
     icon: HeartPulse,
     page: 'root-canal-treatment',
   },
@@ -85,7 +98,10 @@ export default function ConsultantsPage() {
                   )}
                   <p className="mt-6 text-xs font-semibold uppercase tracking-[0.16em] text-primary-600">{consultant.role}</p>
                   <h2 className="mt-2 text-xl font-bold text-ink-900">{consultant.name}</h2>
-                  <p className="mt-3 flex-1 text-sm leading-relaxed text-ink-500">{consultant.text}</p>
+                  <p className="mt-3 text-sm font-medium leading-relaxed text-ink-600">{consultant.text}</p>
+                  <div className="mt-4 flex-1 space-y-3">
+                    {consultant.bio.map((paragraph) => <p key={paragraph} className="text-sm leading-relaxed text-ink-500">{paragraph}</p>)}
+                  </div>
                   <span className="mt-6 inline-flex items-center gap-2 text-sm font-semibold text-primary-700">Explore this care <ArrowRight className="h-4 w-4 transition-transform group-hover:translate-x-1" /></span>
                 </button>
               </StaggerItem>
