@@ -21,7 +21,17 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://dr-sakets-dental-clinic.vercel.app/our-team/dr-aheli</loc>
+    <loc>https://dr-sakets-dental-clinic.vercel.app/our-consultants/dr-aheli</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://dr-sakets-dental-clinic.vercel.app/our-consultants/dr-deep-shah</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://dr-sakets-dental-clinic.vercel.app/our-consultants/dr-maitreyee-bhosle-shah</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>

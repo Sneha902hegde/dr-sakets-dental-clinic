@@ -65,7 +65,15 @@ export const navLinks: NavLink[] = [
           { label: 'Dr. Sneha Hegde', to: '/our-team/dr-sneha' },
         ],
       },
-      { label: 'Our Consultants', to: '/our-consultants' },
+      {
+        label: 'Our Consultants',
+        to: '/our-consultants',
+        children: [
+          { label: 'Dr. Aheli Pal', to: '/our-consultants/dr-aheli' },
+          { label: 'Dr. Deep Shah', to: '/our-consultants/dr-deep-shah' },
+          { label: 'Dr. Maitreyee Bhosle Shah', to: '/our-consultants/dr-maitreyee-bhosle-shah' },
+        ],
+      },
     ],
   },
   {

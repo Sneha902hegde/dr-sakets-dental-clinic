@@ -1,4 +1,4 @@
-export type DoctorProfileKey = 'saket' | 'sneha' | 'aheli';
+export type DoctorProfileKey = 'saket' | 'sneha' | 'aheli' | 'deep' | 'maitreyee';
 
 export type Affiliation = { name: string; role: string };
 
@@ -78,5 +78,34 @@ export const doctorProfiles: Record<DoctorProfileKey, DoctorProfile> = {
     philosophy: 'At Dr. Saket’s Clinic, Dr. Aheli believes surgical care should never feel intimidating. She explains every step clearly so patients experience safe, stress-free treatment and a smooth recovery.',
     researchNote: 'Dr. Aheli has authored over 9 peer-reviewed research publications in national and international medical journals and regularly speaks at scientific conferences. She holds a Registered Design Patent with the Government of India for a Single Piece Hybrid Dental Implant and a registered copyright for a Comprehensive TMJ Assessment Proforma.',
     related: [{ label: 'Wisdom Tooth Removal', page: 'wisdom-tooth-removal' }, { label: 'Dental Implants', page: 'dental-implants' }],
+  },
+  deep: {
+    key: 'deep',
+    name: 'Dr. Deep Shah',
+    role: 'Consultant Endodontist',
+    image: '/images/Endodontist_Aundh.jpeg',
+    intro: 'Dr. Deep Shah is a Consultant Endodontist dedicated to the diagnosis and treatment of conditions affecting the dental pulp and surrounding tissues.',
+    introParagraphs: [
+      'He completed his BDS from KLE Dental College, Belgaum, followed by his MDS from Coorg Dental College, specialising in Conservative Dentistry and Endodontics.',
+      'With an emphasis on careful diagnosis, precision and patient comfort, he aims to preserve natural teeth while addressing the functional and restorative needs of each patient.',
+    ],
+    areas: ['Root canal treatment', 'Management of dental infections', 'TMJ management', 'Occlusal therapy', 'Laser-assisted treatments', 'Full-mouth rehabilitation'],
+    philosophy: 'Committed to continuous learning and the advancement of his clinical skills, Dr. Deep believes in personalised treatment planning that helps restore oral comfort, function and confidence in every smile.',
+    related: [{ label: 'Root Canal Treatment', page: 'root-canal-treatment' }, { label: 'Full Mouth Rehabilitation', page: 'full-mouth-rehabilitation' }],
+  },
+  maitreyee: {
+    key: 'maitreyee',
+    name: 'Dr. Maitreyee Bhosle Shah',
+    role: 'Consultant Paediatric Dentist & Laser Specialist',
+    image: '/images/Pedodontist_Aundh.jpg',
+    intro: 'Dr. Maitreyee Bhosle Shah is a Paediatric Dentist and Laser Specialist dedicated to gentle, preventive and growth-focused dental care for infants, children and adolescents.',
+    introParagraphs: [
+      'She completed her BDS from KLE Dental College, Belagavi, and her MDS in Paediatric Dentistry from Rajiv Gandhi University of Health Sciences, Bengaluru.',
+      'Her clinical approach emphasises early intervention, preventive dentistry and the evaluation of oral habits and breathing patterns to support healthy oral and craniofacial development.',
+      'With expertise in paediatric dental laser applications, she provides minimally invasive care, including assessment and treatment of infant tongue-tie when clinically indicated. She also incorporates photobiomodulation (PBM) and photodynamic therapy (PDT) into selected treatment protocols to support tissue healing and patient comfort.',
+    ],
+    areas: ['Preventive paediatric dentistry', 'Early intervention', 'Oral habits and breathing pattern evaluation', 'Paediatric dental laser applications', 'Infant tongue-tie assessment and treatment', 'Photobiomodulation and photodynamic therapy'],
+    philosophy: 'Dr. Maitreyee’s care is designed to make dental treatment gentle, understandable and supportive of healthy development at every stage of childhood.',
+    related: [{ label: 'Pediatric Dentistry', page: 'pediatric-dentistry' }, { label: 'Preventive Dentistry', page: 'preventive-dentistry' }],
   },
 };

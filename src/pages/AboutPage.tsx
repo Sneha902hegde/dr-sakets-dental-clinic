@@ -130,11 +130,6 @@ export default function AboutPage() {
             </Reveal>
           ))}
         </div>
-        <Reveal className="mt-8 text-center">
-          <button onClick={() => navigate('our-consultants')} className="btn-secondary">
-            Meet Our Consultants <ArrowRight className="h-4 w-4" />
-          </button>
-        </Reveal>
       </Section>
 
       <AboutCTA />

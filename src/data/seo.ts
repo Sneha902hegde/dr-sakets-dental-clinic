@@ -27,7 +27,7 @@ const brand = clinic.shortName; // "Dr. Saket's Dental Clinic"
 const clip = (text: string, max = 158) =>
   text.length <= max ? text : `${text.slice(0, max - 1).trimEnd()}…`;
 
-const staticSeo: Record<'home' | 'about' | 'our-team-dr-saket' | 'our-team-dr-sneha' | 'our-team-dr-aheli' | 'our-consultants' | 'braces' | 'gallery' | 'contact', PageSeo> = {
+const staticSeo: Record<'home' | 'about' | 'our-team-dr-saket' | 'our-team-dr-sneha' | 'our-team-dr-aheli' | 'our-consultant-aheli' | 'our-consultant-deep' | 'our-consultant-maitreyee' | 'braces' | 'gallery' | 'contact', PageSeo> = {
   home: {
     title: `${clinic.name} | Dentist & Orthodontist in Aundh, Pune`,
     description:
@@ -58,11 +58,23 @@ const staticSeo: Record<'home' | 'about' | 'our-team-dr-saket' | 'our-team-dr-sn
       'Meet Dr. Aheli Pal, a Board-Certified Oral and Maxillofacial Surgeon with an MDS and clinical interests in oral surgery, impacted teeth and jaw conditions.',
     path: '/our-team/dr-aheli',
   },
-  'our-consultants': {
-    title: `Our Consultants | ${brand}, Aundh, Pune`,
+  'our-consultant-aheli': {
+    title: `Dr. Aheli Pal | Oral & Maxillofacial Surgeon in Aundh, Pune`,
     description:
-      'Meet the consultant pedodontist, endodontist and oral surgeon supporting comprehensive dental care at Dr. Saket’s clinic in Aundh, Pune.',
-    path: '/our-consultants',
+      'Meet Dr. Aheli Pal, consultant oral & maxillofacial surgeon and implantologist at Dr. Saket’s clinic in Aundh, Pune, with laser dentistry fellowship training.',
+    path: '/our-consultants/dr-aheli',
+  },
+  'our-consultant-deep': {
+    title: `Dr. Deep Shah | Consultant Endodontist in Aundh, Pune`,
+    description:
+      'Meet Dr. Deep Shah, consultant endodontist at Dr. Saket’s clinic in Aundh, Pune, focused on root canal treatment, dental infections and tooth preservation.',
+    path: '/our-consultants/dr-deep-shah',
+  },
+  'our-consultant-maitreyee': {
+    title: `Dr. Maitreyee Bhosle Shah | Paediatric Dentist in Aundh, Pune`,
+    description:
+      'Meet Dr. Maitreyee Bhosle Shah, consultant paediatric dentist and laser specialist offering gentle, preventive dental care for children in Aundh, Pune.',
+    path: '/our-consultants/dr-maitreyee-bhosle-shah',
   },
   braces: {
     title: `Braces & Orthodontics in Aundh, Pune | ${brand}`,
