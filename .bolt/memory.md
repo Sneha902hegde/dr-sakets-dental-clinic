@@ -16,7 +16,7 @@
 - Consultant profile page pattern: photo, name with credentials, role/title line, full bio, bulleted expertise, philosophy section, CTAs to book appointment and related treatments.
 - Prefer real images over placeholders when assets exist; match supplied photos to correct person.
 - Responsive layout, subtle interactions; production-quality per `.bolt/prompt`.
-- Emergency banner component (red emergency icon, call + WhatsApp buttons) exists on contact page; now also rendered on home page, directly under hero and above the "dental care that puts you first" section.
+- Emergency banner component (red emergency icon, call + WhatsApp buttons) on contact page and home page (under hero, above "dental care that puts you first" section).
 
 ## Decisions, constraints & rationale
 
@@ -24,12 +24,12 @@
 - Routes/SEO/sitemap updated for per-consultant pages; old combined page removed; About page button link updated; build verified.
 - Dr. Aheli Pal profile fully expanded from user-supplied content: MDS (Oral & Maxillofacial Surgery, Sharad Pawar Dental College, DMIMS), BDS (Manipal), Laser Dentistry Fellowship (University of Genoa, Italy), ATLS provider, DHA (Dubai) eligibility; expertise spans impaction surgery, implants (bone grafting, sinus lifts, full-mouth rehab), surgical orthodontics/TADs, oral pathology, laser-assisted surgery, TMJ/facial pain; academic highlights: 9+ publications, design patent (Single Piece Hybrid Dental Implant), copyright (TMJ Assessment Proforma).
 - Consultant roster: Dr. Saket, Dr. Aheli Pal, Dr. Deep Shah (Endodontist), Dr. Maitreyee Bhosle Shah (Paediatric Dentist & Laser Specialist); Dr. Saket and Dr. Sneha placeholders replaced with real portraits.
-- Sterilization section highlights Class B autoclave, ultrasonic cleanser, water distiller.
+- Sterilization section highlights Class B autoclave, ultrasonic cleanser, water distiller; now also states each instrument set is individually wrapped and sealed after sterilization, staying protected and untouched until opened for treatment (wording placed after the protocol overview on the Our Clinic page).
 - Consultant data lives in a shared data source so cards and profile pages stay in sync; dropdown/profile pattern reusable as roster grows.
-- **Appointment CTA convention (site-wide):** every "Book Appointment" button must route to the contact page and scroll to the appointment form (section id `book`) via `navigateToSection('book')` — never to the top of contact page or a local section. Apply to any new Book Appointment CTAs.
+- **Appointment CTA convention (site-wide):** every "Book Appointment" button routes to contact page and scrolls to the appointment form (section id `book`) via `navigateToSection('book')` — never top of contact page or a local section. Apply to any new Book Appointment CTAs.
 - Shared helper (`navigateToSection`) handles cross-page navigation plus scroll-to-form; reuse it rather than ad-hoc links.
-- **Emergency banner:** user wants "in pain or swelling, don't wait, call us" banner present on home page too — placement fixed at under hero, above the trust/"dental care that puts you first" section; mirror this placement/pattern if the banner is added to more pages.
-- Fixed a duplicate import in the braces page's "Why choose Dr. Saket" section that was breaking the build; site builds cleanly.
+- Emergency banner placement pattern: under hero, above trust section; mirror if added to more pages.
+- Fixed a duplicate import in the braces page's "Why choose Dr. Saket" section; site builds cleanly.
 
 ## Open questions & assumptions
 
