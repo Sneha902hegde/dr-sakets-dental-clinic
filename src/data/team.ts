@@ -65,12 +65,18 @@ export const doctorProfiles: Record<DoctorProfileKey, DoctorProfile> = {
   },
   aheli: {
     key: 'aheli',
-    name: 'Dr. Aheli Pal',
-    role: 'Oral & Maxillofacial Surgeon',
+    name: 'Dr. Aheli Pal, MDS',
+    role: 'Consultant Oral & Maxillofacial Surgeon | Dental Implantologist | Laser Dentistry Fellow',
     image: '/images/about/oral_surgeon_in_aundh,_nagras_road.jpeg',
-    intro: 'Dr. Aheli Pal is a Board-Certified Oral and Maxillofacial Surgeon with an MDS in Oral & Maxillofacial Surgery from Datta Meghe Institute of Medical Sciences, Wardha.',
-    areas: ['Impacted teeth', 'Oral surgical conditions', 'Facial trauma', 'Jaw-related conditions', 'Conditions affecting facial structures', 'Oral and maxillofacial surgical care'],
-    philosophy: 'Dr. Aheli brings a thoughtful, patient-centred approach to surgical care, with clear guidance and careful attention to each patient’s concerns.',
+    intro: 'Dr. Aheli Pal is a highly accomplished Oral and Maxillofacial Surgeon with over 5 years of extensive clinical and hospital-based surgical experience. Renowned for her precision, gentle approach and commitment to patient comfort, she leads oral surgery and dental implantology care at Dr. Saket’s Orthodontic and Multispeciality Dental Clinic.',
+    introParagraphs: [
+      'Dr. Aheli completed her Bachelor of Dental Surgery (BDS) from Manipal College of Dental Sciences, Manipal, followed by her Master of Dental Surgery (MDS) in Oral and Maxillofacial Surgery from Sharad Pawar Dental College, DMIMS.',
+      'Furthering her commitment to minimally invasive, painless dentistry, she earned an international Fellowship in Laser Dentistry from the University of Genoa, Italy. She is also a certified Advanced Trauma Life Support (ATLS) provider and part of multiple emergency response teams across Pune.',
+      'Beyond her clinical practice in Pune, Dr. Aheli is an internationally recognised specialist with active Specialist Oral & Maxillofacial Surgeon eligibility with the Dubai Health Authority (DHA).',
+    ],
+    areas: ['Painless wisdom tooth and impaction surgery', 'Advanced dental implantology', 'Surgical orthodontics and jaw alignment', 'Jaw cysts, biopsies and oral pathology', 'Laser-assisted oral surgery', 'TMJ and facial pain management'],
+    philosophy: 'At Dr. Saket’s Clinic, Dr. Aheli believes surgical care should never feel intimidating. She explains every step clearly so patients experience safe, stress-free treatment and a smooth recovery.',
+    researchNote: 'Dr. Aheli has authored over 9 peer-reviewed research publications in national and international medical journals and regularly speaks at scientific conferences. She holds a Registered Design Patent with the Government of India for a Single Piece Hybrid Dental Implant and a registered copyright for a Comprehensive TMJ Assessment Proforma.',
     related: [{ label: 'Wisdom Tooth Removal', page: 'wisdom-tooth-removal' }, { label: 'Dental Implants', page: 'dental-implants' }],
   },
 };

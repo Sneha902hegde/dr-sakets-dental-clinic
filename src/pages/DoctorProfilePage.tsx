@@ -91,6 +91,18 @@ export default function DoctorProfilePage({ doctorKey }: DoctorProfilePageProps)
               <p className="text-base leading-relaxed text-ink-500 sm:text-lg">{profile.philosophy}</p>
             </Reveal>
           </Section>
+          {profile.researchNote && (
+            <Section eyebrow="Academic excellence & surgical innovation" title="Contributing to modern dental science">
+              <Reveal className="mx-auto mt-12 max-w-3xl rounded-3xl bg-primary-50 p-8 ring-1 ring-primary-100 sm:p-10">
+                <div className="flex items-start gap-5">
+                  <div className="flex h-12 w-12 shrink-0 items-center justify-center rounded-2xl bg-white text-primary-700 shadow-soft">
+                    <BookOpen className="h-6 w-6" strokeWidth={1.8} />
+                  </div>
+                  <p className="text-base leading-relaxed text-primary-950 sm:text-lg">{profile.researchNote}</p>
+                </div>
+              </Reveal>
+            </Section>
+          )}
         </>
       )}
 

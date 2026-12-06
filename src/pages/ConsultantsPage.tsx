@@ -17,10 +17,15 @@ type ConsultantProfile = {
 
 const consultants: ConsultantProfile[] = [
   {
-    name: 'Dr. Aheli Pal',
-    role: 'Oral & Maxillofacial Surgeon',
-    text: 'Surgical consultation for impacted teeth, oral surgical conditions, facial trauma and jaw-related concerns.',
-    bio: ['Dr. Aheli Pal is a Board-Certified Oral and Maxillofacial Surgeon with an MDS in Oral & Maxillofacial Surgery from Datta Meghe Institute of Medical Sciences, Wardha.'],
+    name: 'Dr. Aheli Pal, MDS',
+    role: 'Consultant Oral & Maxillofacial Surgeon | Dental Implantologist | Laser Dentistry Fellow',
+    text: 'Over 5 years of clinical and hospital-based surgical experience focused on precise, gentle oral surgery and implant care.',
+    bio: [
+      'Dr. Aheli Pal is a highly accomplished Oral and Maxillofacial Surgeon with over 5 years of extensive clinical and hospital-based surgical experience. Renowned for her precision, gentle approach and commitment to patient comfort, she leads oral surgery and dental implantology care at Dr. Saket’s Orthodontic and Multispeciality Dental Clinic.',
+      'She completed her BDS from Manipal College of Dental Sciences, Manipal, followed by her MDS in Oral and Maxillofacial Surgery from Sharad Pawar Dental College, DMIMS. She also holds an international Fellowship in Laser Dentistry from the University of Genoa, Italy, is a certified ATLS provider and has active Specialist Oral & Maxillofacial Surgeon eligibility with the Dubai Health Authority.',
+      'Her clinical expertise includes painless wisdom tooth and impaction surgery, dental implants, surgical orthodontics and jaw alignment, jaw cysts and biopsies, laser-assisted oral surgery, and TMJ and facial pain management.',
+      'Dr. Aheli has authored over 9 peer-reviewed research publications, regularly speaks at scientific conferences, and holds a Registered Design Patent for a Single Piece Hybrid Dental Implant and a registered copyright for a Comprehensive TMJ Assessment Proforma. She believes surgical care should never feel intimidating and explains every step clearly for a safe, stress-free recovery.',
+    ],
     image: '/images/about/oral_surgeon_in_aundh,_nagras_road.jpeg',
     icon: UserRound,
     page: 'our-team-dr-aheli',
