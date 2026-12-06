@@ -53,7 +53,7 @@ export default function SterilizationSection() {
                 Hospital-grade sterilization, handled with care.
               </h2>
               <p className="mt-5 max-w-2xl text-base leading-relaxed text-primary-100 sm:text-lg">
-                Our clinic follows a best-in-class sterilization protocol designed around careful cleaning, dependable sterilization and safe water quality. Every step supports a clean, reassuring environment for our patients and team.
+                Our clinic follows a best-in-class sterilization protocol designed around careful cleaning, dependable sterilization and safe water quality. Each set of instruments is individually wrapped and sealed after sterilization, so it stays protected and untouched until the moment it is opened for your treatment. Every step supports a clean, reassuring environment for our patients and team.
               </p>
             </Reveal>
 
