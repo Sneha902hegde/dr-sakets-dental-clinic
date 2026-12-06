@@ -1,4 +1,5 @@
 import Hero from '../components/Hero';
+import EmergencyBanner from '../components/contact/EmergencyBanner';
 import TrustIndicators from '../components/TrustIndicators';
 import WhyChooseUs from '../components/WhyChooseUs';
 import FeaturedTreatments from '../components/FeaturedTreatments';
@@ -12,6 +13,7 @@ export default function HomePage() {
   return (
     <>
       <Hero />
+      <EmergencyBanner />
       <TrustIndicators />
       <WhyChooseUs />
       <FeaturedTreatments />

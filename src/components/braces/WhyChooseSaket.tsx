@@ -1,7 +1,6 @@
 import {
   GraduationCap, Sparkles, Award, Globe, Microscope, UserRound, HeartHandshake, Cpu, Stethoscope,
 } from 'lucide-react';
-import { GraduationCap, Sparkles, Award, Globe, Microscope, UserRound, HeartHandshake, Cpu, Stethoscope } from 'lucide-react';
 import { Reveal, Stagger, StaggerItem } from '../Reveal';
 import { useSectionNav } from '../../hooks/useSectionNav';
 import { whyChooseSaket } from '../../data/treatments';
