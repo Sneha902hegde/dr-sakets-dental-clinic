@@ -25,6 +25,8 @@
 - Consultant roster: Dr. Saket, Dr. Aheli Pal, Dr. Deep Shah (Endodontist), Dr. Maitreyee Bhosle Shah (Paediatric Dentist & Laser Specialist); Dr. Saket and Dr. Sneha placeholders replaced with real portraits.
 - Sterilization section highlights Class B autoclave, ultrasonic cleanser, water distiller.
 - Consultant data lives in a shared data source so cards and profile pages stay in sync; dropdown/profile pattern should remain reusable as roster grows.
+- **Appointment CTA convention (site-wide):** every "Book Appointment" button (header, home hero, service pages, braces/gallery pages, About page, doctor/consultant profiles, footer contact card, closing CTA bands) must route to the contact page and scroll directly to the appointment form (section id `book`) via `navigateToSection('book')` — never to the top of the contact page or a local section. Apply this pattern to any new Book Appointment CTAs.
+- A shared helper (`navigateToSection`) handles cross-page navigation plus scroll-to-form; reuse it rather than ad-hoc links.
 
 ## Open questions & assumptions
 
