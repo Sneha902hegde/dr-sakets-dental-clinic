@@ -10,12 +10,12 @@ const images = [
 ];
 
 const photoPaths = [
-  '/images/gallery/WhatsApp_Image_2026-09-29_at_3.09.26_PM.jpeg',
-  '/images/Dr_Saket_Rallabhandi.jpg',
-  '/images/about/dr_saket_football.jpg',
+  '/images/gallery/WhatsApp_Image_2026-09-29_at_3.09.26_PM.webp',
+  '/images/Dr_Saket_Rallabhandi.webp',
+  '/images/about/dr_saket_football.webp',
   '/images/clinic-photo-1.webp',
   '/images/clinic-photo-2.webp',
-  '/images/gallery/WhatsApp_Image_2026-09-29_at_3.09.26_PM.jpeg',
+  '/images/gallery/WhatsApp_Image_2026-09-29_at_3.09.26_PM.webp',
 ];
 
 export default function SmileGallery() {

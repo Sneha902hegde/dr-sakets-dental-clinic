@@ -38,7 +38,10 @@ export default function DoctorProfilePage({ doctorKey }: DoctorProfilePageProps)
               <img
                 src={profile.image}
                 alt={`${profile.name}, ${profile.role}`}
+                width={254}
+                height={261}
                 className="aspect-[4/5] w-full rounded-[2rem] object-cover object-top shadow-card ring-1 ring-ink-100"
+                loading="lazy"
               />
             ) : (
               <div className="relative overflow-hidden rounded-[2rem] bg-gradient-to-br from-ink-100 via-stone-100 to-primary-50 shadow-card ring-1 ring-ink-100">

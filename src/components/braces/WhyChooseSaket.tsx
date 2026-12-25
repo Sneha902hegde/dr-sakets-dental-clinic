@@ -20,8 +20,10 @@ export default function WhyChooseSaket() {
               <div className="absolute -inset-3 rounded-[2.25rem] bg-gradient-to-br from-primary-400/30 to-accent-400/30 blur-2xl" />
               <div className="relative overflow-hidden rounded-[2rem] shadow-card ring-1 ring-ink-100">
                 <img
-                  src="/images/Dr_Saket_Rallabhandi.jpg"
+                  src="/images/Dr_Saket_Rallabhandi.webp"
                   alt="Dr. Saket Sai Rallabhandi, MDS Orthodontist"
+                  width={2136}
+                  height={3216}
                   className="h-[28rem] w-full object-cover"
                   loading="lazy"
                 />

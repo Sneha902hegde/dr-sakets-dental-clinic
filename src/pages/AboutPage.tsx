@@ -12,14 +12,14 @@ const teamProfiles = [
     name: 'Dr. Saket Rallabhandi',
     role: 'Orthodontist',
     text: 'Orthodontic and dentofacial expertise with a focus on thoughtful planning, clear communication and confident smiles.',
-    image: '/images/Dr_Saket_Rallabhandi.jpg',
+    image: '/images/Dr_Saket_Rallabhandi.webp',
     page: 'our-team-dr-saket' as Page,
   },
   {
     name: 'Dr. Sneha Hegde',
     role: 'Prosthodontist',
     text: 'Restorative care for missing, damaged and worn teeth, including crowns, bridges, dentures and rehabilitation.',
-    image: '/images/Prosthodontist_in_Aundh.jfif',
+    image: '/images/Prosthodontist_in_Aundh.webp',
     page: 'our-team-dr-sneha' as Page,
   },
 ];
@@ -70,7 +70,7 @@ export default function AboutPage() {
           <Reveal delay={0.12} className="relative">
             <div className="absolute -inset-4 rounded-[2.5rem] bg-gradient-to-br from-primary-300/30 to-accent-300/30 blur-2xl" />
             <div className="relative overflow-hidden rounded-[2rem] bg-white p-3 shadow-card ring-1 ring-ink-100">
-              <img src="/images/clinic-photo-1.webp" alt="Welcoming interior of Dr. Saket’s dental clinic in Aundh" className="h-[24rem] w-full rounded-[1.5rem] object-cover sm:h-[30rem]" />
+              <img src="/images/clinic-photo-1.webp" alt="Welcoming interior of Dr. Saket’s dental clinic in Aundh" width={254} height={261} className="h-[24rem] w-full rounded-[1.5rem] object-cover sm:h-[30rem]" loading="lazy" />
             </div>
           </Reveal>
         </div>

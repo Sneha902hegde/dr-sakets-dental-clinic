@@ -201,6 +201,7 @@ export default function GalleryGrid() {
                 src={current.image}
                 alt={current.alt}
                 className="max-h-[85vh] w-auto rounded-2xl object-contain shadow-2xl"
+                loading="lazy"
               />
               <figcaption className="mt-4 flex items-center justify-center gap-2 text-center text-sm font-medium text-white/90">
                 <Camera className="h-4 w-4 text-accent-300" />

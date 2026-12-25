@@ -103,10 +103,13 @@ export default function Hero() {
             <div className="absolute -inset-4 rounded-[2.5rem] bg-gradient-to-br from-primary-400/30 to-accent-400/30 blur-2xl" />
             <div className="relative overflow-hidden rounded-[2rem] shadow-card ring-1 ring-ink-100">
               <img
-                src="/images/WhatsApp_Image_2026-07-02_at_8.43.57_PM.jpeg"
+                src="/images/WhatsApp_Image_2026-07-02_at_8.43.57_PM.webp"
                 alt="Dr. Saket providing dental care at the clinic"
+                width={960}
+                height={1280}
                 className="h-[26rem] w-full object-cover sm:h-[32rem]"
                 loading="eager"
+                fetchPriority="high"
               />
               <div className="absolute inset-0 bg-gradient-to-t from-ink-900/30 via-transparent to-transparent" />
             </div>

@@ -85,7 +85,7 @@ export default function Navbar() {
         {/* Logo */}
         <button onClick={() => navigate('home' as Page)} className="group flex items-center gap-3" aria-label="Dr. Saket's Dental Clinic home">
           <span className="flex h-11 w-11 items-center justify-center overflow-hidden rounded-2xl bg-white shadow-soft ring-1 ring-ink-100 transition-transform duration-300 group-hover:scale-105">
-            <img src="/unnamed.webp" alt="" className="h-full w-full object-contain" />
+            <img src="/unnamed.webp" alt="" width={254} height={261} className="h-full w-full object-contain" />
           </span>
           <span className="flex flex-col leading-tight">
             <span className="text-[0.95rem] font-bold tracking-tight text-ink-900">

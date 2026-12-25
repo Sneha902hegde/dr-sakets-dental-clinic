@@ -79,7 +79,7 @@ export default function BeforeAfterSlider({
         src={before}
         alt={beforeAlt}
         draggable={false}
-        loading="eager"
+        loading="lazy"
         className={`pointer-events-none absolute top-0 h-full max-w-none ${imageFit === 'contain' ? 'object-contain' : 'object-cover'}`}
         style={layerStyle(beforeMidline)}
       />
@@ -89,7 +89,7 @@ export default function BeforeAfterSlider({
           src={after}
           alt={afterAlt}
           draggable={false}
-          loading="eager"
+          loading="lazy"
           className={`pointer-events-none absolute top-0 h-full max-w-none ${imageFit === 'contain' ? 'object-contain' : 'object-cover'}`}
           style={layerStyle(afterMidline, afterZoom)}
         />

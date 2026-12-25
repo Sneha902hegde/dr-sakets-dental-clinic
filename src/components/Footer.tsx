@@ -51,7 +51,7 @@ export default function Footer() {
         <div className="lg:pr-4">
           <div className="flex items-center gap-3">
             <span className="flex h-11 w-11 items-center justify-center overflow-hidden rounded-2xl bg-white shadow-soft ring-1 ring-white/20">
-              <img src="/unnamed.webp" alt="" className="h-full w-full object-contain" />
+              <img src="/unnamed.webp" alt="" width={254} height={261} className="h-full w-full object-contain" loading="lazy" />
             </span>
             <div className="leading-tight">
               <p className="text-base font-bold text-white">Dr. Saket's Dental</p>

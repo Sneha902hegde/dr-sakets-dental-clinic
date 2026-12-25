@@ -82,8 +82,8 @@ function Hero({ service }: { service: ServiceContent }) {
             {service.key === 'smile-makeover' ? (
               <div className="absolute inset-0 z-0">
                 <BeforeAfterSlider
-                  before="/images/services/smile_make_over_in_aundh.jpeg"
-                  after="/images/services/smile_designing_post_in_aundh.jpeg"
+                  before="/images/services/smile_make_over_in_aundh.webp"
+                  after="/images/services/smile_designing_post_in_aundh.webp"
                   beforeAlt="Before smile makeover treatment"
                   afterAlt="After smile makeover treatment"
                   beforeMidline={0.46}
@@ -93,12 +93,13 @@ function Hero({ service }: { service: ServiceContent }) {
               </div>
             ) : service.key === 'cosmetic-dentistry' ? (
               <div className="absolute inset-0 z-0 flex items-center justify-center bg-white p-4 sm:p-6">
-                <img src={service.image} alt="Cosmetic dentistry before and after result" className="h-full w-full object-contain" />
+                <img src={service.image} alt="Cosmetic dentistry before and after result" className="h-full w-full object-contain" loading="lazy" />
               </div>
             ) : service.image ? (
               <img
                 src={service.image}
                 alt={service.eyebrow}
+                loading="lazy"
                 className={`absolute left-0 w-full ${service.key === 'preventive-dentistry' ? 'inset-0 h-full object-contain' : `object-cover ${service.key === 'dental-implants' ? '-top-1/4 h-[125%] object-bottom' : 'inset-0 h-full'}`}`}
               />
             ) : (

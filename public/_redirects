@@ -1,0 +1,2 @@
+# SPA fallback for Netlify and static hosts reading _redirects
+/*    /index.html   200

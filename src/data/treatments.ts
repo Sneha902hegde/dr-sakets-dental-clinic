@@ -3,7 +3,7 @@ export const bracesHero = {
   title: 'A Straighter Smile Begins Here',
   subtitle:
     "Whether you're considering braces for yourself or your child, Dr. Saket provides personalized orthodontic treatment designed to improve your smile, bite, and long-term oral health.",
-  image: '/images/consultation.jpeg',
+  image: '/images/consultation.webp',
   badges: ['MDS Orthodontist', 'Aundh, Pune'],
 };
 
@@ -19,7 +19,7 @@ export const orthodonticsIntro = {
     { title: 'Improved Function', text: 'Make chewing, biting and speech easier and more efficient.' },
     { title: 'Improved Confidence', text: 'A straighter smile helps you feel comfortable in every moment.' },
   ],
-  image: '/images/braces/Braces_treatment_in_Pune.jpeg',
+  image: '/images/braces/Braces_treatment_in_Pune.webp',
 };
 
 export const conditions = [
@@ -43,7 +43,7 @@ export const braceTypes = [
     advantages: ['Highly predictable results', 'Durable & cost-effective', 'Suitable for complex cases'],
     appearance: 'Visible silver brackets and wires.',
     considerations: 'The most time-tested option; ideal when maximum control is needed.',
-    image: '/images/braces/Metal_Braces_Aundh.JPG',
+    image: '/images/braces/Metal_Braces_Aundh.webp',
   },
   {
     name: 'Ceramic Braces',
@@ -53,7 +53,7 @@ export const braceTypes = [
     advantages: ['Subtle, tooth-coloured brackets', 'Effective for most cases', 'Stain-resistant materials'],
     appearance: 'Blends naturally with your teeth.',
     considerations: 'Slightly more care needed with strongly coloured foods.',
-    image: '/images/braces/WhatsApp_Image_2026-11-02_at_11.50.28_AM.jpeg',
+    image: '/images/braces/WhatsApp_Image_2026-11-02_at_11.50.28_AM.webp',
     fit: 'contain',
   },
   {
@@ -64,7 +64,7 @@ export const braceTypes = [
     advantages: ['Fewer adjustment visits', 'Reduced friction & discomfort', 'Easier oral hygiene'],
     appearance: 'Available in metal or clear options.',
     considerations: 'A modern system suited to most alignment needs.',
-    image: '/images/braces/Self_ligating_braces_in_aundh.jpg',
+    image: '/images/braces/Self_ligating_braces_in_aundh.webp',
   },
   {
     name: 'Early Orthodontic Appliances',
@@ -74,7 +74,7 @@ export const braceTypes = [
     advantages: ['Guides facial growth', 'Reduces future complexity', 'Often avoids extractions'],
     appearance: 'Customised removable or fixed appliances.',
     considerations: 'Best timed with a child\u2019s natural growth phases.',
-    image: '/images/braces/Early_orthodontic_treatment.jpg',
+    image: '/images/braces/Early_orthodontic_treatment.webp',
     fit: 'contain',
   },
 ];

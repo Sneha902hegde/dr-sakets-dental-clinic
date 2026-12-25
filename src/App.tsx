@@ -51,9 +51,16 @@ const pageToPath = (page: Page): string => {
 };
 
 export default function App() {
-  const [page, setPage] = useState<Page>(() =>
-    typeof window !== 'undefined' ? pathToPage(window.location.pathname) : 'home'
-  );
+  const [page, setPage] = useState<Page>(() => {
+    if (typeof window === 'undefined') return 'home';
+    // GitHub Pages 404 fallback hands the original path back via ?p=…
+    const handed = new URLSearchParams(window.location.search).get('p');
+    if (handed) {
+      window.history.replaceState(null, '', handed);
+      return pathToPage(handed);
+    }
+    return pathToPage(window.location.pathname);
+  });
 
   const navigate = useCallback((next: Page) => {
     setPage(next);

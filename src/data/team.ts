@@ -22,7 +22,7 @@ export const doctorProfiles: Record<DoctorProfileKey, DoctorProfile> = {
     key: 'saket',
     name: 'Dr. Saket Sai Rallabhandi',
     role: 'Orthodontist',
-    image: '/images/Dr_Saket_Rallabhandi.jpg',
+    image: '/images/Dr_Saket_Rallabhandi.webp',
     intro: 'Dr. Saket Rallabhandi is an orthodontist and smile designer focused on creating confident smiles through advanced orthodontics, innovation, compassionate care and evidence-based dentistry.',
     areas: ['Braces and orthodontics', 'Clear aligner therapy', 'Dentofacial orthopedics', 'Complex malocclusions', 'Cleft and surgical orthodontics', 'Digital smile planning'],
     philosophy: 'Every plan begins with understanding the patient’s goals, concerns and comfort. Treatment is explained clearly and planned around long-term oral health.',
@@ -32,7 +32,7 @@ export const doctorProfiles: Record<DoctorProfileKey, DoctorProfile> = {
     key: 'sneha',
     name: 'Dr. Sneha Hegde',
     role: 'MDS – Prosthodontics | Prosthodontist',
-    image: '/images/Prosthodontist_in_Aundh.jfif',
+    image: '/images/Prosthodontist_in_Aundh.webp',
     education: [
       { degree: 'BDS', institution: 'SDM Dental College, Dharwad' },
       { degree: 'MDS – Prosthodontics', institution: 'Sri Hasanamba Dental College, Hassan' },
@@ -67,7 +67,7 @@ export const doctorProfiles: Record<DoctorProfileKey, DoctorProfile> = {
     key: 'aheli',
     name: 'Dr. Aheli Pal, MDS',
     role: 'Consultant Oral & Maxillofacial Surgeon | Dental Implantologist | Laser Dentistry Fellow',
-    image: '/images/about/oral_surgeon_in_aundh,_nagras_road.jpeg',
+    image: '/images/about/oral_surgeon_in_aundh,_nagras_road.webp',
     intro: 'Dr. Aheli Pal is a highly accomplished Oral and Maxillofacial Surgeon with over 5 years of extensive clinical and hospital-based surgical experience. Renowned for her precision, gentle approach and commitment to patient comfort, she leads oral surgery and dental implantology care at Dr. Saket’s Orthodontic and Multispeciality Dental Clinic.',
     introParagraphs: [
       'Dr. Aheli completed her Bachelor of Dental Surgery (BDS) from Manipal College of Dental Sciences, Manipal, followed by her Master of Dental Surgery (MDS) in Oral and Maxillofacial Surgery from Sharad Pawar Dental College, DMIMS.',
@@ -83,7 +83,7 @@ export const doctorProfiles: Record<DoctorProfileKey, DoctorProfile> = {
     key: 'deep',
     name: 'Dr. Deep Shah',
     role: 'Consultant Endodontist',
-    image: '/images/Endodontist_Aundh.jpeg',
+    image: '/images/Endodontist_Aundh.webp',
     intro: 'Dr. Deep Shah is a Consultant Endodontist dedicated to the diagnosis and treatment of conditions affecting the dental pulp and surrounding tissues.',
     introParagraphs: [
       'He completed his BDS from KLE Dental College, Belgaum, followed by his MDS from Coorg Dental College, specialising in Conservative Dentistry and Endodontics.',
@@ -97,7 +97,7 @@ export const doctorProfiles: Record<DoctorProfileKey, DoctorProfile> = {
     key: 'maitreyee',
     name: 'Dr. Maitreyee Bhosle Shah',
     role: 'Consultant Paediatric Dentist & Laser Specialist',
-    image: '/images/Pedodontist_Aundh.jpg',
+    image: '/images/Pedodontist_Aundh.webp',
     intro: 'Dr. Maitreyee Bhosle Shah is a Paediatric Dentist and Laser Specialist dedicated to gentle, preventive and growth-focused dental care for infants, children and adolescents.',
     introParagraphs: [
       'She completed her BDS from KLE Dental College, Belagavi, and her MDS in Paediatric Dentistry from Rajiv Gandhi University of Health Sciences, Bengaluru.',
@@ -112,7 +112,7 @@ export const doctorProfiles: Record<DoctorProfileKey, DoctorProfile> = {
     key: 'prajwal',
     name: 'Dr. Prajwal Sonawane',
     role: 'Consultant Paediatric Dentist',
-    image: '/images/pedontontist_in_Aundh.jpeg',
+    image: '/images/pedontontist_in_Aundh.webp',
     intro: 'Dr. Prajwal Sonawane is a Consultant Paediatric Dentist dedicated to building healthy, cavity-free smiles and positive dental experiences for children from infancy through adolescence.',
     introParagraphs: [
       'Holding a BDS from Maharashtra University of Health Sciences (MUHS) and an MDS in Paediatric & Preventive Dentistry from Pravara Institute of Medical Sciences, he combines specialised clinical training with a calm, child-friendly approach.',

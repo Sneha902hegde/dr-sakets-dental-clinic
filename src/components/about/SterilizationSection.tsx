@@ -32,7 +32,7 @@ export default function SterilizationSection() {
             <div className="absolute -inset-3 rounded-[2.25rem] bg-accent-300/20 blur-2xl" />
             <div className="relative overflow-hidden rounded-[2rem] bg-white p-2 shadow-card ring-1 ring-white/20">
               <img
-                src="/images/Sterlization_in_dental_clinic_aundh.jpeg"
+                src="/images/Sterlization_in_dental_clinic_aundh.webp"
                 alt="Hospital-grade sterilization zone with Class B autoclave, ultrasonic cleanser and water distiller"
                 className="h-[22rem] w-full rounded-[1.5rem] object-cover sm:h-[30rem]"
                 loading="lazy"

@@ -14,21 +14,21 @@ type Case = {
 const cases: Case[] = [
   {
     label: 'Overbite corrected',
-    before: '/images/braces/Before_overbite.jpg',
-    after: '/images/braces/After_overbite copy.JPG',
+    before: '/images/braces/Before_overbite.webp',
+    after: '/images/braces/After_overbite copy.webp',
     midlines: [0.5, 0.5],
     afterZoom: 1.35,
   },
   {
     label: 'Crowding corrected',
-    before: '/images/braces/deep_bite_correction.jpeg',
-    after: '/images/braces/braces_doctor_pune.jpg',
+    before: '/images/braces/deep_bite_correction.webp',
+    after: '/images/braces/braces_doctor_pune.webp',
     midlines: [0.505, 0.6],
   },
   {
     label: 'Spacing closed',
-    before: '/images/braces/IMG_1673_copy.jpg',
-    after: '/images/braces/IMG_8365_copy.jpg',
+    before: '/images/braces/IMG_1673_copy.webp',
+    after: '/images/braces/IMG_8365_copy.webp',
     midlines: [0.5, 0.5],
   },
 ];
