@@ -72,6 +72,7 @@ export const navLinks: NavLink[] = [
           { label: 'Dr. Aheli Pal (Oral & Maxillofacial Surgeon)', to: '/our-consultants/dr-aheli' },
           { label: 'Dr. Deep Shah (Endodontist)', to: '/our-consultants/dr-deep-shah' },
           { label: 'Dr. Maitreyee Bhosle Shah (Paediatric Dentist)', to: '/our-consultants/dr-maitreyee-bhosle-shah' },
+          { label: 'Dr. Prajwal Sonawane (Paediatric Dentist)', to: '/our-consultants/dr-prajwal-sonawane' },
         ],
       },
     ],

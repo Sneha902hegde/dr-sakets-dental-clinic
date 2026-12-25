@@ -9,6 +9,7 @@ export type Page =
   | 'our-consultant-aheli'
   | 'our-consultant-deep'
   | 'our-consultant-maitreyee'
+  | 'our-consultant-prajwal'
   | 'braces'
   | 'gallery'
   | 'contact'

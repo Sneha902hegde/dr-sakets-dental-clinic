@@ -27,7 +27,7 @@ const brand = clinic.shortName; // "Dr. Saket's Dental Clinic"
 const clip = (text: string, max = 158) =>
   text.length <= max ? text : `${text.slice(0, max - 1).trimEnd()}…`;
 
-const staticSeo: Record<'home' | 'about' | 'our-team-dr-saket' | 'our-team-dr-sneha' | 'our-team-dr-aheli' | 'our-consultant-aheli' | 'our-consultant-deep' | 'our-consultant-maitreyee' | 'braces' | 'gallery' | 'contact', PageSeo> = {
+const staticSeo: Record<'home' | 'about' | 'our-team-dr-saket' | 'our-team-dr-sneha' | 'our-team-dr-aheli' | 'our-consultant-aheli' | 'our-consultant-deep' | 'our-consultant-maitreyee' | 'our-consultant-prajwal' | 'braces' | 'gallery' | 'contact', PageSeo> = {
   home: {
     title: `${clinic.name} | Dentist & Orthodontist in Aundh, Pune`,
     description:
@@ -75,6 +75,12 @@ const staticSeo: Record<'home' | 'about' | 'our-team-dr-saket' | 'our-team-dr-sn
     description:
       'Meet Dr. Maitreyee Bhosle Shah, consultant paediatric dentist and laser specialist offering gentle, preventive dental care for children in Aundh, Pune.',
     path: '/our-consultants/dr-maitreyee-bhosle-shah',
+  },
+  'our-consultant-prajwal': {
+    title: `Dr. Prajwal Sonawane | Paediatric Dentist in Pune`,
+    description:
+      'Meet Dr. Prajwal Sonawane, consultant paediatric dentist offering preventive, minimally invasive and child-friendly dental care across Pune and PCMC.',
+    path: '/our-consultants/dr-prajwal-sonawane',
   },
   braces: {
     title: `Braces & Orthodontics in Aundh, Pune | ${brand}`,

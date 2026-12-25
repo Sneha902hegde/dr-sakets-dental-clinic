@@ -1,4 +1,4 @@
-export type DoctorProfileKey = 'saket' | 'sneha' | 'aheli' | 'deep' | 'maitreyee';
+export type DoctorProfileKey = 'saket' | 'sneha' | 'aheli' | 'deep' | 'maitreyee' | 'prajwal';
 
 export type Affiliation = { name: string; role: string };
 
@@ -106,6 +106,20 @@ export const doctorProfiles: Record<DoctorProfileKey, DoctorProfile> = {
     ],
     areas: ['Preventive paediatric dentistry', 'Early intervention', 'Oral habits and breathing pattern evaluation', 'Paediatric dental laser applications', 'Infant tongue-tie assessment and treatment', 'Photobiomodulation and photodynamic therapy'],
     philosophy: 'Dr. Maitreyee’s care is designed to make dental treatment gentle, understandable and supportive of healthy development at every stage of childhood.',
+    related: [{ label: 'Pediatric Dentistry', page: 'pediatric-dentistry' }, { label: 'Preventive Dentistry', page: 'preventive-dentistry' }],
+  },
+  prajwal: {
+    key: 'prajwal',
+    name: 'Dr. Prajwal Sonawane',
+    role: 'Consultant Paediatric Dentist',
+    image: '/images/pedontontist_in_Aundh.jpeg',
+    intro: 'Dr. Prajwal Sonawane is a Consultant Paediatric Dentist dedicated to building healthy, cavity-free smiles and positive dental experiences for children from infancy through adolescence.',
+    introParagraphs: [
+      'Holding a BDS from Maharashtra University of Health Sciences (MUHS) and an MDS in Paediatric & Preventive Dentistry from Pravara Institute of Medical Sciences, he combines specialised clinical training with a calm, child-friendly approach.',
+      'Practising across Pune, PCMC and nearby regions as a visiting paediatric dental consultant, Dr. Prajwal focuses on prevention, minimally invasive care and timely treatment that supports healthy smiles as children grow.',
+    ],
+    areas: ['Preventive paediatric dentistry', 'Minimally invasive treatment for early decay', 'Management of white spot lesions', 'Preventive and interceptive orthodontic treatment', 'Root canal treatment for milk teeth', 'Crowns and restorative care for primary teeth'],
+    philosophy: 'Dr. Prajwal believes that early, gentle and preventive care can help children grow up with healthier teeth and a positive relationship with dental visits.',
     related: [{ label: 'Pediatric Dentistry', page: 'pediatric-dentistry' }, { label: 'Preventive Dentistry', page: 'preventive-dentistry' }],
   },
 };

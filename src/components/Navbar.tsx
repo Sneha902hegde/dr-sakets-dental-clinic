@@ -45,6 +45,8 @@ export default function Navbar() {
       navigate('our-consultant-deep');
     } else if (to === '/our-consultants/dr-maitreyee-bhosle-shah') {
       navigate('our-consultant-maitreyee');
+    } else if (to === '/our-consultants/dr-prajwal-sonawane') {
+      navigate('our-consultant-prajwal');
     } else if (to === '/braces') {
       navigate('braces');
     } else if (to === '/gallery') {
@@ -65,6 +67,7 @@ export default function Navbar() {
     if (to === '/our-consultants/dr-aheli') return page === 'our-consultant-aheli' || page === 'our-team-dr-aheli';
     if (to === '/our-consultants/dr-deep-shah') return page === 'our-consultant-deep';
     if (to === '/our-consultants/dr-maitreyee-bhosle-shah') return page === 'our-consultant-maitreyee';
+    if (to === '/our-consultants/dr-prajwal-sonawane') return page === 'our-consultant-prajwal';
     if (to === '/braces') return page === 'braces';
     if (to === '/gallery') return page === 'gallery';
     if (to === '/contact') return page === 'contact';

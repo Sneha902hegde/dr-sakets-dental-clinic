@@ -24,6 +24,7 @@ const pathToPage = (rawPath: string): Page => {
   if (path === '/our-consultants/dr-aheli') return 'our-consultant-aheli';
   if (path === '/our-consultants/dr-deep-shah') return 'our-consultant-deep';
   if (path === '/our-consultants/dr-maitreyee-bhosle-shah') return 'our-consultant-maitreyee';
+  if (path === '/our-consultants/dr-prajwal-sonawane') return 'our-consultant-prajwal';
   if (path === '/braces') return 'braces';
   if (path === '/gallery') return 'gallery';
   if (path === '/contact') return 'contact';
@@ -41,6 +42,7 @@ const pageToPath = (page: Page): string => {
   if (page === 'our-consultant-aheli') return '/our-consultants/dr-aheli';
   if (page === 'our-consultant-deep') return '/our-consultants/dr-deep-shah';
   if (page === 'our-consultant-maitreyee') return '/our-consultants/dr-maitreyee-bhosle-shah';
+  if (page === 'our-consultant-prajwal') return '/our-consultants/dr-prajwal-sonawane';
   if (page === 'braces') return '/braces';
   if (page === 'gallery') return '/gallery';
   if (page === 'contact') return '/contact';
@@ -104,6 +106,7 @@ export default function App() {
             : page === 'our-team-dr-aheli' || page === 'our-consultant-aheli' ? <DoctorProfilePage doctorKey="aheli" />
             : page === 'our-consultant-deep' ? <DoctorProfilePage doctorKey="deep" />
             : page === 'our-consultant-maitreyee' ? <DoctorProfilePage doctorKey="maitreyee" />
+            : page === 'our-consultant-prajwal' ? <DoctorProfilePage doctorKey="prajwal" />
             : page === 'braces' ? <BracesPage />
             : page === 'gallery' ? <GalleryPage />
             : page === 'contact' ? <ContactPage />
