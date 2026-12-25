@@ -61,7 +61,7 @@ function CardGrid({ items, className = '' }: { items: { title: string; text: str
 }
 
 function Hero({ service }: { service: ServiceContent }) {
-  const { navigate, navigateToSection } = useNav();
+  const { navigateToSection } = useNav();
   return (
     <section className="relative overflow-hidden bg-gradient-to-br from-primary-50 via-white to-accent-50 pt-32 pb-20 sm:pt-40 sm:pb-28">
       <div className="pointer-events-none absolute inset-0 bg-grid opacity-40" />
@@ -187,7 +187,7 @@ function Related({ service }: { service: ServiceContent }) {
 }
 
 function AppointmentCta({ service }: { service: ServiceContent }) {
-  const { navigate, navigateToSection } = useNav();
+  const { navigateToSection } = useNav();
   return (
     <section className="relative overflow-hidden bg-gradient-to-br from-primary-800 via-primary-700 to-primary-900 py-20 sm:py-24">
       <div className="pointer-events-none absolute inset-0 bg-grid opacity-20" />
